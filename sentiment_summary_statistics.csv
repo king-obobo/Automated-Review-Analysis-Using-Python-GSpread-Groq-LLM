@@ -1,9 +1,15 @@
 Metric,Value
-Total Reviews Analyzed,10
-Total Positive Reviews,8
-Total Negative Reviews,2
-Percentage Positive Reviews,80.0%
-Percentage Negative Reviews,20.0%
-Class with Highest Negative Sentiment,Dresses (40.00%)
-Class with Highest Positive Sentiment,Blouses (100.00%)
-Total Clothing Classes Analyzed,5
+Total Reviews Analyzed,200
+Total Positive Reviews,122
+Total Negative Reviews,52
+Total Neutral Reviews,25
+Total Error Reviews,1
+Percentage Positive Reviews,61.0%
+Percentage Negative Reviews,26.0%
+Percentage Neutral Reviews,12.5%
+Percentage Error Reviews,0.5%
+Class with Highest Error Sentiment,Fine gauge (6.67%)
+Class with Highest Negative Sentiment,Swim (100.00%)
+Class with Highest Neutral Sentiment,Outerwear (37.50%)
+Class with Highest Positive Sentiment,Sleep (100.00%)
+Total Clothing Classes Analyzed,14

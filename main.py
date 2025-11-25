@@ -8,7 +8,7 @@ load_dotenv()
 
 def main():
     
-    # Setting my path to credentials
+    # Setting my path to credentials to authenticate gspread client
     creds = "credentials/credentials.json"
 
     # Getting sheet id from environment variable
@@ -22,7 +22,7 @@ def main():
     df = pd.read_csv("data/Womens Clothing E-Commerce Reviews.csv")
 
     # Now let us limit our dataframe to first 200 rows
-    df_limited = df.iloc[:10].copy()
+    df_limited = df.iloc[:200].copy()
     
     pipeline = Pipeline(groq_api_key=api_key, creds=creds, gspread_sheet_id=sheet_id, service_email=service_account_email)
     
