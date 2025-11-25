@@ -14,8 +14,11 @@ Explain folders and file responsibilities.
 Mandatory:
 
 **Raw Data sheet (before pipeline)**
+
 **Processed sheet (after pipeline)**
+
 **Analysis Summary**
+
 **Sentiment distribution report + key insights.**
 
 ## Reproducibility Steps
